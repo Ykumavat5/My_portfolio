@@ -160,7 +160,7 @@ const Projects = () => {
                   <img
                     src={project.image}
                     alt={`${project.title} screenshot`}
-                    loading="lazy"
+                    
                     className="w-full h-full object-cover object-top"
                     onError={(e) => {
                       e.currentTarget.onerror = null;
