@@ -160,7 +160,6 @@ const Projects = () => {
                   <img
                     src={project.image}
                     alt={`${project.title} screenshot`}
-                    
                     className="w-full h-full object-cover object-top"
                     onError={(e) => {
                       e.currentTarget.onerror = null;
